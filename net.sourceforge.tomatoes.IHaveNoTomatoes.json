@@ -32,8 +32,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://sourceforge.net/projects/mikmod/files/libmikmod/3.1.27/libmikmod-3.1.27.tar.gz",
-                    "sha256": "097031a226beeec9e9d2aca3138ea87f3a95f89e6971bc00a51f12bd769f2ef9",
+                    "url": "https://sourceforge.net/projects/mikmod/files/libmikmod/3.1.28/libmikmod-3.1.28.tar.gz",
+                    "sha256": "4b27930f1eaafd3fe6e351e1629d323237c18688cb5d3916881d7db43352ba4f",
                     "x-checker-data": {
                         "type": "html",
                         "url": "https://sourceforge.net/projects/mikmod/rss",
